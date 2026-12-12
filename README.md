@@ -26,6 +26,7 @@ OpenAI-compatible APIs are becoming the common interface for model access. The h
 
 - [llm-gateway-benchmark](https://github.com/quotacheap/llm-gateway-benchmark) - Benchmark OpenAI-compatible gateways for latency, success rate, and repeatable scenarios.
 - [openai-compatible-healthcheck](https://github.com/quotacheap/openai-compatible-healthcheck) - Proposed healthcheck pattern for endpoint compatibility, auth, chat completions, streaming, and error formats.
+- [Kunavo streaming tool-call fixture lab](https://github.com/cooldk/kunavo-examples/tree/main/streaming-tool-calls) - Replay synthetic Chat Completions streams offline in Node.js to inspect interleaved tool arguments, missing indexes, and truncated output.
 
 ## Cost and Budget Control
 

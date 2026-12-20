@@ -17,6 +17,8 @@ OpenAI-compatible APIs are becoming the common interface for model access. The h
 
 ## Gateways and API Layers
 
+- [SealedIn](https://sealedin.ai) - Privacy-focused AI router with no account or registration required, uncensored models and abliterated routes; prepaid inference and free MCP model/documentation discovery.
+
 - [QuotaCheap](https://www.quota.cheap) - OpenAI-compatible API gateway with server-side upstream credentials, user API keys, quotas, logs, usage tracking, balances, and billing visibility.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Proxy and SDK for calling many LLM providers with an OpenAI-compatible interface.
 - [OpenRouter](https://openrouter.ai) - Unified API for accessing multiple models through an OpenAI-compatible style interface.

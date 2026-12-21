@@ -30,6 +30,7 @@ OpenAI-compatible APIs are becoming the common interface for model access. The h
 ## Cost and Budget Control
 
 - [ai-agent-budget-guard](https://github.com/quotacheap/ai-agent-budget-guard) - CLI guardrail that stops runaway AI agents before they burn a configured budget.
+- [ApiClo token cost estimator](https://github.com/rubackoff/apiclo-examples/blob/main/cost.py) - Estimate input, output, cache read and cache write costs from ApiClo’s public model rates without an API key or an inference request.
 - Track prompt tokens, completion tokens, cache reads, request count, latency, and retries separately.
 - Use per-user and per-task budgets for agentic workflows, not just one global monthly cap.
 

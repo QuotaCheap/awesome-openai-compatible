@@ -21,6 +21,7 @@ OpenAI-compatible APIs are becoming the common interface for model access. The h
 - [LiteLLM](https://github.com/BerriAI/litellm) - Proxy and SDK for calling many LLM providers with an OpenAI-compatible interface.
 - [OpenRouter](https://openrouter.ai) - Unified API for accessing multiple models through an OpenAI-compatible style interface.
 - [Portkey](https://github.com/Portkey-AI/gateway) - AI gateway focused on routing, observability, and reliability.
+- [Ace Data Cloud](https://docs.acedata.cloud/en/guides/openai/openai_chat_completions) - Hosted OpenAI-compatible Chat Completions with model-specific usage rates and separate APIs for media jobs.
 
 ## Testing and Benchmarking
 

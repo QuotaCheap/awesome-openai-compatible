@@ -21,6 +21,7 @@ OpenAI-compatible APIs are becoming the common interface for model access. The h
 - [LiteLLM](https://github.com/BerriAI/litellm) - Proxy and SDK for calling many LLM providers with an OpenAI-compatible interface.
 - [OpenRouter](https://openrouter.ai) - Unified API for accessing multiple models through an OpenAI-compatible style interface.
 - [Portkey](https://github.com/Portkey-AI/gateway) - AI gateway focused on routing, observability, and reliability.
+- [Vooqi (伍六七API)](https://vooqi.xyz/) - Hosted multi-model API gateway with a documented OpenAI-compatible `/v1` endpoint, prepaid usage, and model-group-scoped API keys; see the [integration guide](https://vooqi.xyz/docs/guide.md).
 
 ## Testing and Benchmarking
 

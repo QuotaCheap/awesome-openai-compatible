@@ -21,6 +21,7 @@ OpenAI-compatible APIs are becoming the common interface for model access. The h
 - [LiteLLM](https://github.com/BerriAI/litellm) - Proxy and SDK for calling many LLM providers with an OpenAI-compatible interface.
 - [OpenRouter](https://openrouter.ai) - Unified API for accessing multiple models through an OpenAI-compatible style interface.
 - [Portkey](https://github.com/Portkey-AI/gateway) - AI gateway focused on routing, observability, and reliability.
+- [Alvarious](https://alvarious.com) - OpenAI-compatible API (also Anthropic Messages and OpenAI Responses endpoints) for 33 open-weight models — 30 of them uncensored or abliterated — with prepaid per-token billing and no subscription.
 
 ## Testing and Benchmarking
 
